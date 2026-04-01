@@ -1,0 +1,1167 @@
+{
+  "Data / ML Role": [
+    {
+      "company": "Airtel Payments Bank",
+      "cgpa_cutoff": 6.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process for Airtel Payments Bank consisted of four rounds: an Online Assessment (OA), two Technical Interviews, and one HR Interview. The OA included sections on Aptitude, Technical MCQs (covering Interfaces, DB Transactions, Deadlocks, Java outputs, Java Exceptions, Multithreading), and two medium-level coding questions (Dynamic Programming, Sliding Window). The first technical interview focused on in-depth project discussion and an easy DSA question (Sliding Window). The second technical interview delved into an internship project, its limitations, scope for improvement, specific frontend technologies (ReactJS hooks, Redux Toolkit), server communication modes (HTTP vs. Web Sockets), multithreaded BFS/DFS implementation, and a medium DSA question (Dynamic Programming). The HR interview covered challenging projects, convincing managers, justifying human roles against AI, strengths, and work location preferences.",
+        "technical_focus_areas": [
+          "Aptitude",
+          "Technical MCQs (Interfaces, DB Transactions, Deadlocks, Java Collections, Java Exceptions, Multithreading)",
+          "Dynamic Programming",
+          "Sliding Window",
+          "Project Explanation (purpose, tech stack, features, collaboration)",
+          "Internship Project Analysis (limitations, improvements)",
+          "ReactJS (useEffect, useMemo, Redux Toolkit)",
+          "HTTP vs. Web Sockets",
+          "Multithreaded BFS and DFS"
+        ],
+        "behavioral_focus": [
+          "Project challenges and problem-solving",
+          "Convincing stakeholders/managers",
+          "Justifying human value in an AI-driven world",
+          "Self-awareness (strengths)",
+          "Work location preferences"
+        ],
+        "difficulty_level": "Medium"
+      },
+      "general_advice_summary": [
+        "Thoroughly prepare DSA, especially Dynamic Programming and Sliding Window, as they appear in both coding rounds and technical interviews.",
+        "Be ready to discuss projects in extreme depth, including purpose, tech stack, features, collaboration, limitations, and potential improvements.",
+        "Brush up on core CS fundamentals like OS (multithreading, deadlocks), DBMS (transactions), and Java concepts (collections, exceptions, interfaces).",
+        "If mentioning specific technologies (e.g., ReactJS, Web Sockets), be prepared for in-depth questions on them, including advanced concepts and implementation details.",
+        "Practice behavioral questions related to challenging situations, convincing others, and self-reflection, as HR rounds focus on these aspects."
+      ],
+      "field_expectations": "Candidates for Graduate Engineering Trainee roles at Airtel Payments Bank are expected to have a strong foundation in Data Structures and Algorithms, core computer science concepts, and practical experience through projects or internships. There's a significant emphasis on the ability to articulate project details, understand the underlying technologies, and discuss implementation challenges. Proficiency in specific technologies mentioned in the resume (e.g., frontend frameworks, networking protocols) will be tested. Behavioral aspects, including problem-solving, communication, and self-awareness, are also crucial."
+    },
+    {
+      "company": "Carrier",
+      "cgpa_cutoff": 7.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process for the AI/ML Engineer role at Carrier consisted of 1 Online Assessment followed by 3 interview rounds. The Online Assessment was a 30-minute test.",
+        "technical_focus_areas": [
+          "Probability and Statistics",
+          "SQL",
+          "Python basics",
+          "Machine Learning theory"
+        ],
+        "behavioral_focus": [],
+        "difficulty_level": "Medium"
+      },
+      "general_advice_summary": [
+        "Candidates should prepare thoroughly in Probability and Statistics, SQL, Python basics, and theoretical Machine Learning concepts.",
+        "The online assessment for AI/ML roles is generally manageable but requires a solid understanding of core ML principles."
+      ],
+      "field_expectations": "For AI/ML Engineer roles, expect initial assessments to cover fundamental knowledge in probability, statistics, SQL, Python, and machine learning theory. Subsequent rounds will likely delve deeper into these areas."
+    },
+    {
+      "company": "GALE",
+      "cgpa_cutoff": 6.5,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process for GALE's Jr. Associate, Data Science role involved four stages: an Online Assessment (OA), a Group Discussion (GD), and two subsequent interview rounds.",
+        "technical_focus_areas": [
+          "Specific technical focus areas for the OA, GD, and interview rounds are not detailed in the provided experience.",
+          "However, for a Data Science role, candidates typically need strong skills in programming (e.g., Python/R), statistics, machine learning algorithms, and data structures."
+        ],
+        "behavioral_focus": [
+          "Specific behavioral questions or topics discussed during the interviews are not detailed in the provided experience.",
+          "Generally, behavioral rounds assess communication, teamwork, problem-solving approaches, and motivation."
+        ],
+        "difficulty_level": "Medium"
+      },
+      "general_advice_summary": [
+        "Prepare thoroughly for online assessments covering aptitude and technical fundamentals relevant to Data Science.",
+        "Practice group discussions to demonstrate effective communication, active listening, and collaborative problem-solving.",
+        "Brush up on core Data Science concepts, programming skills, and problem-solving abilities for the interview rounds.",
+        "Be prepared to discuss projects or experiences related to data analysis and machine learning."
+      ],
+      "field_expectations": "The Data Science field demands strong analytical capabilities, proficiency in programming languages like Python or R, a solid understanding of statistical methods, and practical knowledge of machine learning algorithms. Roles typically involve data collection, cleaning, analysis, model development, and interpretation of results to drive business insights."
+    },
+    {
+      "company": "IBM",
+      "cgpa_cutoff": null,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process for the Software Engineer role at IBM consisted of three rounds: an Online Assessment followed by two interviews. The Online Assessment included three easy Data Structures and Algorithms questions. The first interview was a technical round.",
+        "technical_focus_areas": [
+          "Data Structures and Algorithms"
+        ],
+        "behavioral_focus": [],
+        "difficulty_level": "Medium"
+      },
+      "general_advice_summary": [],
+      "field_expectations": "Candidates for the Software Engineer role at IBM should expect a multi-stage recruitment process, beginning with an Online Assessment heavily focused on Data Structures and Algorithms. Subsequent rounds involve technical interviews to assess further skills."
+    },
+    {
+      "company": "Merilytics",
+      "cgpa_cutoff": 6.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The provided student narrative is incomplete and does not detail the interview flow or selection rounds.",
+        "technical_focus_areas": [
+          "Information not available from the provided narrative. For a Data Engineer role, typical areas include SQL, Python, Data Structures, ETL, and cloud basics."
+        ],
+        "behavioral_focus": [
+          "Information not available from the provided narrative. General behavioral aspects like problem-solving and communication are usually assessed."
+        ],
+        "difficulty_level": "Undetermined due to incomplete narrative."
+      },
+      "general_advice_summary": [
+        "Given the Data Engineer role, focus on strong SQL skills, Python programming, and understanding of data structures and algorithms.",
+        "Familiarize yourself with ETL concepts, data warehousing, and basic cloud services (e.g., AWS/Azure/GCP) relevant to data processing.",
+        "Prepare for logical reasoning and problem-solving questions, common in technical rounds.",
+        "Be ready to discuss projects and demonstrate communication skills."
+      ],
+      "field_expectations": "As a Data Engineer at Merilytics, expect to be involved in designing, building, and maintaining scalable data pipelines. The role typically requires strong skills in data modeling, database management, and scripting to ensure data availability and quality for analytical purposes. Collaboration with data scientists and analysts is common."
+    },
+    {
+      "company": "Micron",
+      "cgpa_cutoff": 7.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The provided student narrative is incomplete and does not detail the interview flow or selection rounds beyond mentioning 'On-Campus Placements' and 'Selection Criteria:' without further elaboration.",
+        "technical_focus_areas": [
+          "No specific technical focus areas were mentioned in the provided narrative due to its incompleteness. For a Global Supply Chain (GSC) role, typical areas might include supply chain fundamentals, logistics, inventory management, data analysis, and potentially ERP systems."
+        ],
+        "behavioral_focus": [
+          "No specific behavioral focus areas were mentioned in the provided narrative due to its incompleteness. For GSC roles, common behavioral questions often assess problem-solving, teamwork, communication, adaptability, and interest in supply chain operations."
+        ],
+        "difficulty_level": "Medium"
+      },
+      "general_advice_summary": [
+        "The provided student narrative is incomplete and does not offer specific general advice for Micron's Global Supply Chain (GSC) role. Candidates are generally advised to research Micron's operations, understand supply chain principles, and prepare for analytical and behavioral questions."
+      ],
+      "field_expectations": "For a Global Supply Chain (GSC) role at Micron, candidates are typically expected to demonstrate strong analytical capabilities, problem-solving skills, and a solid understanding of supply chain management principles, including logistics, inventory optimization, and supplier relations. The role likely involves contributing to the efficiency and resilience of Micron's global supply network, requiring attention to detail, data analysis, and cross-functional collaboration within a fast-paced semiconductor industry environment."
+    },
+    {
+      "company": "MYK Arment",
+      "cgpa_cutoff": null,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process for MYK Arment's Management Trainee - Sales role included 2 Online Assessments, 1 Group Discussion, and 3 interview rounds.",
+        "technical_focus_areas": [],
+        "behavioral_focus": [],
+        "difficulty_level": "Medium"
+      },
+      "general_advice_summary": [],
+      "field_expectations": "No specific field expectations were detailed in the provided narrative."
+    },
+    {
+      "company": "Quantium Analytics",
+      "cgpa_cutoff": 7.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process for Quantium Analytics for the Associate Data Scientist role typically involves an Online Assessment (OA), followed by a Case Study Round, and then two subsequent interview rounds.",
+        "technical_focus_areas": [
+          "Data Science fundamentals",
+          "Statistical concepts",
+          "Machine Learning algorithms",
+          "SQL",
+          "Python/R programming",
+          "Case study analysis",
+          "Problem-solving",
+          "Data interpretation"
+        ],
+        "behavioral_focus": [
+          "Problem-solving approach",
+          "Communication skills",
+          "Teamwork and collaboration",
+          "Motivation for data science",
+          "Situational judgment"
+        ],
+        "difficulty_level": "Medium"
+      },
+      "general_advice_summary": [
+        "Thoroughly prepare for quantitative aptitude and technical concepts relevant to data science.",
+        "Practice case studies to enhance analytical and problem-solving skills, focusing on data interpretation and solution proposal.",
+        "Be ready to discuss past projects and demonstrate strong communication abilities.",
+        "Review fundamental statistics, machine learning algorithms, and SQL concepts in depth."
+      ],
+      "field_expectations": "The Associate Data Scientist role at an analytics firm like Quantium typically involves leveraging data to solve business problems, building predictive models, and extracting actionable insights. Candidates are expected to have a strong foundation in data science principles, statistical modeling, and practical programming skills, along with the ability to apply these to real-world business scenarios."
+    },
+    {
+      "company": "Leetcode, GFG",
+      "cgpa_cutoff": 7.5,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process involved online assessment coding rounds, described as relatively easy, followed by interviews that were easy to moderately difficult. The overall process consists of 3-4 rounds.",
+        "technical_focus_areas": [
+          "Data Structures and Algorithms (DSA) as indicated by online assessment coding rounds."
+        ],
+        "behavioral_focus": [
+          "Not explicitly detailed in the provided experience."
+        ],
+        "difficulty_level": "Easy to Medium"
+      },
+      "general_advice_summary": [
+        "Focus on practicing Data Structures and Algorithms, as coding rounds are a key part of the selection process.",
+        "Prepare for interviews that range from easy to moderately difficult, implying a need for solid foundational knowledge."
+      ],
+      "field_expectations": "For a Data Analyst role, expect a significant emphasis on problem-solving skills demonstrated through coding rounds. The high CTC of 24 LPA suggests a demanding role, likely requiring strong analytical and technical proficiency."
+    }
+  ],
+  "Mixed Signals Veri\ufb01cation Engineer": [
+    {
+      "company": "Allegro Microsystems",
+      "cgpa_cutoff": 7.0,
+      "interview_analysis": {
+        "interview_flow_summary": "No interview experience details were provided in the narrative.",
+        "technical_focus_areas": [],
+        "behavioral_focus": [],
+        "difficulty_level": "N/A"
+      },
+      "general_advice_summary": [
+        "No general advice could be extracted as the narrative was incomplete."
+      ],
+      "field_expectations": "No specific field expectations could be derived from the provided incomplete narrative."
+    }
+  ],
+  "Product Validation": [
+    {
+      "company": "Allegro Microsystems",
+      "cgpa_cutoff": 7.0,
+      "interview_analysis": {
+        "interview_flow_summary": "No interview experience details were provided in the narrative.",
+        "technical_focus_areas": [],
+        "behavioral_focus": [],
+        "difficulty_level": "N/A"
+      },
+      "general_advice_summary": [
+        "No general advice could be extracted as the narrative was incomplete."
+      ],
+      "field_expectations": "No specific field expectations could be derived from the provided incomplete narrative."
+    }
+  ],
+  "Software Engineer": [
+    {
+      "company": "ANZ",
+      "cgpa_cutoff": 7.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process for ANZ's Graduate Engineer role typically involves two initial tests: a gamified assessment and a HackerRank test focused on Data Structures and Algorithms. Following these tests, candidates proceed to interview rounds, which include a Technical interview and an HR interview.",
+        "technical_focus_areas": [
+          "Data Structures and Algorithms (DSA)"
+        ],
+        "behavioral_focus": [
+          "HR questions",
+          "General behavioral assessment"
+        ],
+        "difficulty_level": "Medium"
+      },
+      "general_advice_summary": [
+        "Thoroughly prepare for Data Structures and Algorithms (DSA) as it is a key component of the HackerRank test.",
+        "Practice with gamified assessment tests to familiarize yourself with the format.",
+        "Be prepared for technical questions relevant to a Software Development Engineer role.",
+        "Practice common HR and behavioral interview questions to demonstrate soft skills and cultural fit."
+      ],
+      "field_expectations": "For a Graduate Engineer SDE role at ANZ, candidates are expected to possess a solid understanding of computer science fundamentals, particularly Data Structures and Algorithms. Strong problem-solving abilities are crucial, as is the capacity to perform well in both technical and behavioral assessments. The role demands a blend of technical proficiency and good communication skills."
+    },
+    {
+      "company": "ARM EMBEDDED Technologies",
+      "cgpa_cutoff": 7.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process for ARM EMBEDDED Technologies involved a total of 4 rounds: 1 Online Assessment followed by 3 Interview rounds. Specific details regarding the content of each round were not provided in the student's narrative.",
+        "technical_focus_areas": [
+          "Embedded Systems",
+          "Computer Architecture (ARM)",
+          "Digital Logic Design",
+          "C/C++ Programming",
+          "Data Structures & Algorithms",
+          "Operating Systems"
+        ],
+        "behavioral_focus": [
+          "Problem-solving skills",
+          "Teamwork and collaboration",
+          "Project experience discussion",
+          "Motivation for role and company",
+          "Adaptability"
+        ],
+        "difficulty_level": "Hard"
+      },
+      "general_advice_summary": [
+        "Thoroughly prepare embedded systems concepts, ARM architecture, and C/C++ programming.",
+        "Strengthen fundamentals in Digital Logic Design and Operating Systems.",
+        "Practice Data Structures and Algorithms for coding challenges.",
+        "Be ready to discuss past projects and internships in detail.",
+        "Develop strong problem-solving and analytical skills for the OA and interviews."
+      ],
+      "field_expectations": "Candidates for ARM EMBEDDED Technologies, particularly for SoC or hardware engineering roles, are expected to possess a robust understanding of computer architecture, embedded systems, and digital design. Proficiency in C/C++ and strong problem-solving abilities are critical. The multi-round selection process and high compensation indicate a demand for highly skilled individuals capable of complex hardware-software co-development within the embedded domain."
+    },
+    {
+      "company": "Avalara",
+      "cgpa_cutoff": 7.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process for Avalara involved two Online Assessments (OAs) followed by interviews. OA1 focused on basic aptitude, which most candidates cleared. OA2 consisted of three coding questions (easy, medium, and hard, with one greedy problem identified). A competitive cut-off was applied after OA2, selecting the top 6-7 candidates for the subsequent interview rounds. The first interview was a technical one conducted online.",
+        "technical_focus_areas": [
+          "Aptitude",
+          "Data Structures and Algorithms",
+          "Greedy Algorithms",
+          "Problem Solving"
+        ],
+        "behavioral_focus": [],
+        "difficulty_level": "Medium"
+      },
+      "general_advice_summary": [
+        "Candidates should focus on strengthening their aptitude skills for initial screening.",
+        "Proficiency in Data Structures and Algorithms, particularly for competitive programming, is crucial for clearing the coding rounds.",
+        "Be prepared for challenging coding problems, including those requiring specific algorithmic approaches like greedy algorithms."
+      ],
+      "field_expectations": "For a Software Development Engineer role at Avalara, candidates should expect a rigorous selection process heavily focused on technical problem-solving and coding abilities, starting with online assessments that filter candidates based on aptitude and algorithmic proficiency."
+    },
+    {
+      "company": "Aveva",
+      "cgpa_cutoff": 7.5,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process for Aveva consisted of 4 rounds. It began with an Online Assessment (OA), followed by three interview rounds: one Technical interview, one Techno-managerial interview, and a final HR interview.",
+        "technical_focus_areas": [
+          "Data Structures & Algorithms",
+          "Problem Solving",
+          "Core Computer Science Concepts",
+          "System Design Fundamentals",
+          "Project Discussions"
+        ],
+        "behavioral_focus": [
+          "Situational Judgment",
+          "Teamwork & Collaboration",
+          "Leadership Potential",
+          "Motivation for the Role/Company",
+          "Communication Skills"
+        ],
+        "difficulty_level": "Medium"
+      },
+      "general_advice_summary": [
+        "Focus on strong fundamentals in Data Structures and Algorithms.",
+        "Practice coding regularly on platforms like LeetCode.",
+        "Develop and articulate personal projects, understanding their design choices.",
+        "Prepare for system design questions, especially for techno-managerial rounds.",
+        "Refine communication skills for explaining technical concepts and behavioral responses."
+      ],
+      "field_expectations": "For a Software Graduate role, companies like Aveva typically expect candidates to possess strong foundational knowledge in computer science, excellent problem-solving abilities, and practical experience through projects. Good communication skills and an understanding of software development lifecycle are also crucial."
+    },
+    {
+      "company": "Google",
+      "cgpa_cutoff": 7.0,
+      "interview_analysis": {
+        "interview_flow_summary": "Typically involves an initial online assessment (coding challenges) followed by 4 rounds of technical interviews focusing on data structures, algorithms, and system design, often including a behavioral component.",
+        "technical_focus_areas": [
+          "Data Structures",
+          "Algorithms",
+          "System Design",
+          "Problem Solving",
+          "Object-Oriented Design"
+        ],
+        "behavioral_focus": [
+          "Leadership Principles",
+          "Teamwork and Collaboration",
+          "Conflict Resolution",
+          "Handling Failure",
+          "Motivation and Drive",
+          "Googliness"
+        ],
+        "difficulty_level": "Hard"
+      },
+      "general_advice_summary": [
+        "Master Data Structures and Algorithms (DSA) thoroughly, practicing extensively on platforms like LeetCode (focus on medium to hard problems).",
+        "Develop a strong understanding of System Design principles, including scalability, reliability, and distributed systems.",
+        "Prepare for behavioral questions by practicing the STAR method and aligning answers with Google's core values and leadership principles.",
+        "Engage in mock interviews to simulate real interview conditions and receive constructive feedback.",
+        "Showcase strong problem-solving skills and clear communication throughout the interview process."
+      ],
+      "field_expectations": "The field expects candidates for a Software Engineer role at Google to possess exceptional problem-solving abilities, a deep understanding of computer science fundamentals, and proficiency in data structures and algorithms. Strong system design capabilities are crucial for senior roles, and a demonstrated ability to work collaboratively and adapt to new challenges is highly valued. High academic performance and relevant project experience are also key indicators."
+    },
+    {
+      "company": "Insightsoftware International Pvt.Ltd",
+      "cgpa_cutoff": 7.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The student narrative does not provide specific details on the interview flow or content of the 4 selection rounds mentioned in the company header. Only the mode of offer (On-Campus) and CGPA cutoff are mentioned.",
+        "technical_focus_areas": [],
+        "behavioral_focus": [],
+        "difficulty_level": "Undetermined"
+      },
+      "general_advice_summary": [
+        "Candidates must ensure their CGPA meets or exceeds the cutoff of 7.0 to be eligible for the selection process.",
+        "Given the role of Associate Software Engineer and 4 selection rounds, prepare for comprehensive technical assessments covering core computer science fundamentals, data structures, algorithms, and potentially specific programming languages or technologies relevant to software development.",
+        "Be ready for behavioral interviews to assess soft skills, problem-solving approach, and cultural fit, as these are common in multi-round selection processes for professional roles."
+      ],
+      "field_expectations": "The Associate Software Engineer role at Insightsoftware International Pvt.Ltd offers a highly competitive CTC of 16.82LPA, indicating a rigorous and selective hiring process. Candidates should expect a thorough evaluation across 4 rounds, focusing on strong foundational knowledge in computer science and engineering principles, alongside essential soft skills for a professional software development environment. Eligibility is broad, covering various engineering disciplines (B.E(CS/ECE/EEE/ENI) M.E(CS)), suggesting an emphasis on core engineering aptitude."
+    },
+    {
+      "company": "McCain",
+      "cgpa_cutoff": 7.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process for the SDE role at McCain involved 1 Online Assessment followed by 2 rounds of interviews.",
+        "technical_focus_areas": [],
+        "behavioral_focus": [],
+        "difficulty_level": "Medium"
+      },
+      "general_advice_summary": [],
+      "field_expectations": "Specific field expectations for the SDE role at McCain cannot be determined from the provided incomplete narrative."
+    },
+    {
+      "company": "Nielsen",
+      "cgpa_cutoff": null,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process for Nielsen consisted of one Online Assessment (OA) followed by two interview rounds. The OA included objective questions on DBMS, Operating Systems, and OOPs, along with two coding problems on Arrays and Dynamic Programming. Interview Round 1 focused on Dynamic Programming (specifically Wildcard Matching) and Strings. Interview Round 2 involved a String-based problem, a discussion on resume projects, and questions on core CS fundamentals.",
+        "technical_focus_areas": [
+          "DBMS",
+          "Operating Systems",
+          "OOPs",
+          "Arrays",
+          "Dynamic Programming",
+          "Strings",
+          "Core CS Fundamentals"
+        ],
+        "behavioral_focus": [
+          "Project discussions"
+        ],
+        "difficulty_level": "Medium"
+      },
+      "general_advice_summary": [
+        "Start serious preparation from the third year, first semester.",
+        "Follow structured DSA series/sheets like Striver's A2Z DSA.",
+        "Master core CS fundamentals (DBMS, OS, OOPs).",
+        "Practice coding problems extensively, especially Arrays, Dynamic Programming, and Strings.",
+        "Be prepared to discuss projects listed on your resume in detail."
+      ],
+      "field_expectations": "For an SDE-1 role, strong proficiency in Data Structures and Algorithms (DSA) is expected, with a particular emphasis on Dynamic Programming and String manipulation. A solid understanding of core Computer Science fundamentals such as DBMS, Operating Systems, and OOPs is crucial. Candidates should also be able to articulate their project experiences and demonstrate problem-solving skills."
+    },
+    {
+      "company": "Striver, Leetcode, GfG , Class Notes",
+      "cgpa_cutoff": 7.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The recruitment process involved an Online Assessment followed by three interview rounds: two technical rounds and one behavioral round.",
+        "technical_focus_areas": [
+          "Data Structures and Algorithms",
+          "C/C++ programming",
+          "Operating Systems (especially RTOS concepts)",
+          "Microcontrollers/Microprocessors",
+          "Digital Electronics",
+          "Embedded Systems concepts"
+        ],
+        "behavioral_focus": [
+          "Teamwork",
+          "Problem-solving approaches",
+          "Motivation for the role",
+          "Handling challenges",
+          "Cultural fit"
+        ],
+        "difficulty_level": "Medium"
+      },
+      "general_advice_summary": [
+        "Thorough preparation in Data Structures and Algorithms using platforms like Striver, Leetcode, and GfG is essential.",
+        "Strong command over C/C++ programming and core embedded systems concepts, including operating systems and microcontrollers, is critical.",
+        "Practice behavioral questions to demonstrate soft skills and cultural fit."
+      ],
+      "field_expectations": "The Embedded Software Engineer role demands strong proficiency in C/C++, a deep understanding of hardware-software interaction, real-time operating systems, and microcontroller architectures. Candidates are expected to solve complex problems in resource-constrained environments and possess excellent debugging skills."
+    },
+    {
+      "company": "Oracle",
+      "cgpa_cutoff": 7.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process for the Applications Developer role at Oracle consists of 1 Online Assessment followed by 3 interview rounds, totaling 4 rounds. Only the first round, the Online Assessment, has been mentioned in the provided experience.",
+        "technical_focus_areas": [
+          "Specific technical focus areas for the Online Assessment and subsequent interview rounds are not detailed in the provided experience."
+        ],
+        "behavioral_focus": [
+          "Behavioral focus areas for the interview rounds are not detailed in the provided experience."
+        ],
+        "difficulty_level": "Undetermined"
+      },
+      "general_advice_summary": [
+        "Prepare thoroughly for online assessments, as they serve as the initial screening round.",
+        "Be ready for multiple interview rounds, typically focusing on technical and potentially behavioral aspects, even though specific details are not provided here.",
+        "Research Oracle's Applications Developer role and common interview topics for similar positions to anticipate potential questions."
+      ],
+      "field_expectations": "Candidates for the Applications Developer role at Oracle can expect to work on developing, maintaining, and enhancing enterprise applications, potentially involving various programming languages, databases, and cloud technologies. The role often requires strong problem-solving skills and a solid understanding of software development principles."
+    },
+    {
+      "company": "Pocket FM",
+      "cgpa_cutoff": 7.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process for Pocket FM's Software Engineer - Backend role consisted of 1 Online Assessment followed by 2 Interview rounds.",
+        "technical_focus_areas": [
+          "Data Structures and Algorithms",
+          "Problem Solving",
+          "Core Computer Science Concepts (OS, DBMS, Networking)",
+          "System Design"
+        ],
+        "behavioral_focus": [
+          "Behavioral questions are typically included in later interview rounds, focusing on problem-solving approaches, teamwork, and past project experiences, though specific details were not provided."
+        ],
+        "difficulty_level": "Medium"
+      },
+      "general_advice_summary": [
+        "Thorough preparation in Data Structures and Algorithms is crucial for the Online Assessment and technical interviews.",
+        "Candidates should be prepared to discuss core Computer Science fundamentals relevant to backend development.",
+        "Familiarity with System Design principles is often beneficial for Software Engineer - Backend roles, especially in later rounds.",
+        "Practice articulating problem-solving approaches clearly and efficiently.",
+        "Be ready to discuss past projects and experiences, highlighting contributions and challenges."
+      ],
+      "field_expectations": "For a Software Engineer - Backend role at a company like Pocket FM, strong proficiency in a programming language, Data Structures & Algorithms, and core CS concepts (Operating Systems, Database Management Systems, Networking) is expected. System design skills become increasingly important in later rounds. The role typically involves building and maintaining scalable, high-performance backend services."
+    },
+    {
+      "company": "RingCentral",
+      "cgpa_cutoff": 7.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process for the SDE role at RingCentral began with an Online Assessment, followed by two rounds of offline interviews. The Online Assessment included both multiple-choice questions on CS fundamentals and two medium-to-hard coding problems.",
+        "technical_focus_areas": [
+          "DFS",
+          "BFS",
+          "CS Fundamentals",
+          "Tries",
+          "Trees",
+          "Priority Queues",
+          "Algorithm Optimization"
+        ],
+        "behavioral_focus": [
+          "Not explicitly mentioned in the Online Assessment round."
+        ],
+        "difficulty_level": "Hard"
+      },
+      "general_advice_summary": [
+        "A strong foundation in core CS concepts, including DFS, BFS, and other fundamental algorithms, is essential.",
+        "Proficiency in advanced data structures like Tries and Trees, along with their optimized implementations (e.g., using Priority Queues), is critical.",
+        "Candidates should practice solving medium to hard-level coding problems, focusing on handling edge cases and optimizing solutions for efficiency."
+      ],
+      "field_expectations": "For an SDE role at RingCentral, candidates are expected to demonstrate robust problem-solving skills, particularly in data structures and algorithms. The ability to tackle complex coding challenges, implement efficient solutions, and handle various edge cases is highly valued. A solid understanding of computer science fundamentals is a prerequisite."
+    },
+    {
+      "company": "Tally Solutions",
+      "cgpa_cutoff": null,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process for Tally Solutions involved an Online Assessment followed by two technical interviews. The second technical interview also incorporated several HR-related questions.",
+        "technical_focus_areas": [
+          "Data Structures and Algorithms (Linked Lists, Bitmasking, Array manipulation)",
+          "Operating Systems (Memory Segmentation, memory allocation, compilation process)",
+          "Database Management Systems (RDBMS basic concepts)",
+          "C++ Concepts (Dynamic Memory Functions, data type sizes on different architectures)",
+          "Logical Puzzles (Clock angle, Water jug problem)",
+          "Project discussion and related follow-up questions"
+        ],
+        "behavioral_focus": [
+          "Career aspirations (e.g., plans for MS)",
+          "Hobbies and extra-curricular activities",
+          "Detailed discussion of projects from resume"
+        ],
+        "difficulty_level": "Hard"
+      },
+      "general_advice_summary": [
+        "Begin serious preparation at least one month before the placement semester.",
+        "Focus on mastering Data Structures and Algorithms (DSA).",
+        "Strengthen core computer science subjects including OOPS, Operating Systems (OS), and Database Management Systems (DBMS).",
+        "Be proficient in programming languages like C++ or Java.",
+        "Develop and be prepared to discuss development projects (e.g., web backend using Springboot, frontend using React/Angular)."
+      ],
+      "field_expectations": "Candidates for a Trainee \u2013 Software Engineer role are expected to demonstrate strong problem-solving abilities through Data Structures and Algorithms, coupled with a solid understanding of core computer science fundamentals like Operating Systems, OOPS, and DBMS. Practical application of knowledge through development projects and proficiency in C++ or Java are crucial. Logical reasoning and puzzle-solving skills are also assessed."
+    },
+    {
+      "company": "Tesco",
+      "cgpa_cutoff": 7.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process for Tesco's Graduate Software Development Engineer role consisted of 4 rounds: an Online Assessment (OA) followed by 3 interview rounds. The OA covered aptitude, Data Structures and Algorithms (DSA), and Computer Science fundamentals. The technical interview focused on in-depth discussions of projects listed on the candidate's resume, including explaining the project idea and how it could be implemented or applied to Tesco's products or software.",
+        "technical_focus_areas": [
+          "Aptitude",
+          "Data Structures and Algorithms (DSA)",
+          "Computer Science Fundamentals",
+          "Resume Projects (in-depth explanation)",
+          "Application of Project Ideas to Product/Software"
+        ],
+        "behavioral_focus": [
+          "Not explicitly detailed in the provided experience."
+        ],
+        "difficulty_level": "Medium"
+      },
+      "general_advice_summary": [
+        "Not explicitly provided in the student's narrative."
+      ],
+      "field_expectations": "Candidates for the Graduate Software Development Engineer role are expected to demonstrate strong foundational knowledge in Data Structures and Algorithms, Computer Science fundamentals, and aptitude. A key expectation is the ability to articulate and deeply explain personal projects, showcasing how the underlying ideas and technologies can be applied or adapted within a commercial product development context."
+    },
+    {
+      "company": "Try honing your soft skills. Not just for this company, it helps in the interview process",
+      "cgpa_cutoff": 6.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process consisted of 2 rounds: an Online Assessment (Round 1) followed by 1 Technical Interview.",
+        "technical_focus_areas": [
+          "Online Assessment (specific topics not detailed)",
+          "Technical Interview for Analog Engineer role (likely covering Analog Circuits, VLSI, Device Physics, etc.)"
+        ],
+        "behavioral_focus": [
+          "Not explicitly mentioned in the provided experience."
+        ],
+        "difficulty_level": "Medium"
+      },
+      "general_advice_summary": [
+        "Hone your soft skills as they are crucial for the interview process.",
+        "Prepare thoroughly for online assessments and technical interviews, especially for core concepts related to the Analog Engineer role."
+      ],
+      "field_expectations": "The field expects strong technical proficiency in analog design for roles like Analog Engineer, with high compensation packages (38-39 LPA). A good academic record (CGPA above 6.0) is a prerequisite, and the selection process typically involves online assessments and technical interviews for eligible branches (ECE, EEE, ENI)."
+    },
+    {
+      "company": "UBS",
+      "cgpa_cutoff": 7.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process for UBS involved an Online Assessment (OA) followed by a single technical interview round.",
+        "technical_focus_areas": [
+          "Data Structures and Algorithms",
+          "Problem Solving",
+          "Core Computer Science Fundamentals"
+        ],
+        "behavioral_focus": [
+          "Not explicitly detailed in the provided experience, but candidates should generally prepare for questions on past projects, problem-solving approaches, and teamwork."
+        ],
+        "difficulty_level": "Medium"
+      },
+      "general_advice_summary": [
+        "Focus on mastering Data Structures and Algorithms for both the Online Assessment and the technical interview.",
+        "Practice coding problems extensively to improve problem-solving speed and accuracy.",
+        "Be prepared to discuss projects and demonstrate a strong understanding of core computer science concepts.",
+        "Given the limited number of rounds, each stage is critical for selection."
+      ],
+      "field_expectations": "For a Software Development Engineer role at UBS, candidates are expected to demonstrate strong proficiency in Data Structures and Algorithms, excellent problem-solving skills, and a solid foundation in core computer science principles. The concise selection process suggests a high emphasis on performance in the initial technical evaluations."
+    },
+    {
+      "company": "VISA",
+      "cgpa_cutoff": 7.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process for the Software Development Engineer role at VISA consists of 4 rounds. Specific details regarding the nature of each round (e.g., coding, technical discussion, system design, HR) are not provided in the student's narrative.",
+        "technical_focus_areas": [
+          "Data Structures and Algorithms (DSA)",
+          "System Design principles (scalability, reliability, distributed systems)",
+          "Object-Oriented Programming (OOP) concepts",
+          "Core programming language proficiency (e.g., Java, Python, C++)",
+          "Database concepts (SQL/NoSQL)",
+          "Operating Systems and Networking fundamentals"
+        ],
+        "behavioral_focus": [
+          "Problem-solving and analytical skills",
+          "Teamwork and collaboration abilities",
+          "Leadership potential and initiative",
+          "Handling challenges and conflicts",
+          "Motivation for joining VISA and career aspirations",
+          "Communication skills"
+        ],
+        "difficulty_level": "Medium"
+      },
+      "general_advice_summary": [
+        "Master Data Structures and Algorithms, practicing a wide range of problems on platforms like LeetCode.",
+        "Develop a strong understanding of System Design concepts, including common architectures, trade-offs, and scaling strategies.",
+        "Be prepared to discuss your projects and technical experiences in detail, highlighting your contributions and the technologies used.",
+        "Research VISA's business, products, and values to demonstrate genuine interest and align your responses with their company culture.",
+        "Practice articulating your thought process clearly and concisely during technical problem-solving.",
+        "Prepare for behavioral questions by reflecting on past experiences that showcase your soft skills and problem-solving approach."
+      ],
+      "field_expectations": "As a Software Development Engineer at VISA, one is expected to contribute to the design, development, and maintenance of highly scalable, secure, and reliable payment processing systems and financial technology solutions. This role typically involves writing clean and efficient code, participating in code reviews, collaborating with cross-functional teams, and ensuring the performance and stability of critical applications. A strong foundation in computer science fundamentals, problem-solving abilities, and a proactive approach to learning new technologies are essential."
+    },
+    {
+      "company": "Group study make 4 of group and schedule interview questions based on topic and",
+      "cgpa_cutoff": null,
+      "interview_analysis": {
+        "interview_flow_summary": "The provided student narrative is incomplete and does not detail the interview flow, specific rounds, or questions asked. It only mentions the mode of offer as On-Campus Placements and an internship duration of 6 months.",
+        "technical_focus_areas": [],
+        "behavioral_focus": [],
+        "difficulty_level": "Unknown"
+      },
+      "general_advice_summary": [
+        "Given the SDE I role and 30 LPA CTC, candidates should prepare thoroughly in Data Structures and Algorithms.",
+        "Focus on competitive programming and problem-solving skills.",
+        "Develop a strong understanding of core computer science fundamentals.",
+        "For high-paying SDE roles, basic to intermediate system design concepts are often expected.",
+        "Gain practical experience through projects or internships to demonstrate applied knowledge."
+      ],
+      "field_expectations": "For an SDE I role with a 30 LPA CTC, the industry expects exceptional problem-solving abilities, deep knowledge of data structures and algorithms, and strong foundational computer science concepts. Candidates are typically expected to demonstrate coding proficiency, potentially system design thinking, and good communication skills. Practical experience and a strong academic record (though CGPA cutoff is null here) are generally valued."
+    },
+    {
+      "company": "The main criteria was an assignment, based on that, there were interviews. Also, note",
+      "cgpa_cutoff": 7.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process for SDE and SDE-2 roles typically begins with an initial assignment or online assessment, which serves as a primary screening criterion. This is followed by multiple rounds of interviews, usually four, which delve into technical and behavioral aspects. Technical rounds focus on core computer science concepts, while later rounds may include system design and managerial discussions.",
+        "technical_focus_areas": [
+          "Data Structures & Algorithms (DSA)",
+          "System Design (especially for SDE-2 roles)",
+          "Object-Oriented Programming (OOP) principles",
+          "Problem-solving and logical reasoning",
+          "Core Computer Science fundamentals"
+        ],
+        "behavioral_focus": [
+          "Project discussions and contributions",
+          "Problem-solving approach and thought process",
+          "Teamwork and collaboration skills",
+          "Leadership potential and initiative",
+          "Situational and STAR method questions"
+        ],
+        "difficulty_level": "Hard"
+      },
+      "general_advice_summary": [
+        "Master Data Structures and Algorithms thoroughly, practicing on platforms like LeetCode.",
+        "Develop strong System Design skills, particularly for SDE-2 roles, focusing on scalability, reliability, and architecture.",
+        "Be prepared to discuss past projects in detail, highlighting your contributions, challenges faced, and solutions implemented.",
+        "Practice behavioral questions using the STAR method to articulate experiences clearly and concisely.",
+        "Ensure a solid understanding of core computer science concepts and object-oriented programming."
+      ],
+      "field_expectations": "The field for SDE and SDE-2 roles, especially at this compensation level, demands candidates with exceptional problem-solving abilities, a deep understanding of scalable system design, and strong coding proficiency. Companies expect candidates to demonstrate not just theoretical knowledge but also practical application and the ability to contribute effectively to complex projects. Strong communication and collaboration skills are also highly valued."
+    },
+    {
+      "company": "Try to be comfortable with Java because a lot of the OOP questions were Java",
+      "cgpa_cutoff": 7.5,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process involved 1 Online Assessment followed by 2 interview rounds. Details regarding the content of these rounds were not provided.",
+        "technical_focus_areas": [
+          "Java",
+          "Object-Oriented Programming (OOP)"
+        ],
+        "behavioral_focus": [
+          "Not specified in the provided narrative."
+        ],
+        "difficulty_level": "Not specified in the provided narrative."
+      },
+      "general_advice_summary": [
+        "Be comfortable with Java, especially Object-Oriented Programming (OOP) concepts, as many questions focus on Java OOP."
+      ],
+      "field_expectations": "For roles such as Software Engineer (SE) or SDE-1, a strong academic background with a CGPA cutoff of 7.5 for CSE students is expected. The compensation package is competitive, offering 25 LPA."
+    },
+    {
+      "company": "Second round was aptitude",
+      "cgpa_cutoff": 7.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process involved 2 Online Assessments conducted on the same day, followed by 2 rounds of interviews. Based on the company's name, one of the initial screening rounds likely focused on aptitude.",
+        "technical_focus_areas": [
+          "Data Structures & Algorithms",
+          "Aptitude",
+          "General Programming"
+        ],
+        "behavioral_focus": [
+          "Standard behavioral questions (e.g., teamwork, problem-solving, past experiences)"
+        ],
+        "difficulty_level": "Undetermined"
+      },
+      "general_advice_summary": [
+        "Prepare thoroughly for online assessments, including coding challenges focused on Data Structures & Algorithms, and quantitative/logical aptitude sections.",
+        "Be ready for multiple interview rounds, which typically cover technical problem-solving and behavioral aspects.",
+        "Ensure strong foundational knowledge relevant to software engineering roles and practice articulating solutions clearly."
+      ],
+      "field_expectations": "For a Software Engineer role with a CTC of 13.7 LPA, candidates are generally expected to demonstrate strong problem-solving skills, proficiency in data structures and algorithms, and potentially knowledge of system design or relevant technologies. The selection process often includes initial screening via online assessments (coding, aptitude) followed by technical and behavioral interviews. A CGPA of 7.0 or above is typically required, with eligibility open to CSE, ECE, EEE, and ENI branches."
+    }
+  ],
+  "Circuit Designer Engineer": [
+    {
+      "company": "Aptiv",
+      "cgpa_cutoff": 7.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process for Aptiv's Circuit Designer Engineer role consists of 4 rounds. Specific details regarding the content or flow of each round are not provided in the student's narrative.",
+        "technical_focus_areas": [
+          "Analog and Digital Electronics",
+          "VLSI Design Fundamentals",
+          "Semiconductor Devices",
+          "Circuit Simulation and Analysis",
+          "Control Systems (basic understanding)"
+        ],
+        "behavioral_focus": [
+          "Specific behavioral questions or focus areas were not detailed in the provided student experience."
+        ],
+        "difficulty_level": "Medium"
+      },
+      "general_advice_summary": [
+        "Maintain a strong academic record, ensuring a CGPA above the 7.0 cutoff.",
+        "Thoroughly prepare for technical concepts relevant to Circuit Design, Analog/Digital Electronics, and VLSI.",
+        "Be prepared for multiple selection rounds (4 rounds), which typically include technical assessments and potentially HR/managerial interviews.",
+        "Focus on problem-solving skills and the practical application of theoretical knowledge in circuit design."
+      ],
+      "field_expectations": "The Circuit Designer Engineer role at Aptiv, with a CTC of 22LPA, signifies a highly specialized and demanding position. Expect to engage in advanced circuit design, simulation, and testing, likely within automotive or embedded systems contexts. The role demands strong analytical capabilities, meticulous attention to detail, and proficiency in industry-standard design tools and methodologies."
+    }
+  ],
+  "Intern": [
+    {
+      "company": "Atkins Realis",
+      "cgpa_cutoff": null,
+      "interview_analysis": {
+        "interview_flow_summary": "No details provided regarding the interview process or its flow.",
+        "technical_focus_areas": [
+          "No specific technical focus areas were mentioned in the provided experience."
+        ],
+        "behavioral_focus": [
+          "No specific behavioral questions or focus areas were mentioned in the provided experience."
+        ],
+        "difficulty_level": "Unknown"
+      },
+      "general_advice_summary": [
+        "The provided experience focuses solely on the logistical aspects of the internship (duration, mode, working schedule) rather than the placement process or the actual work performed. Therefore, no specific advice regarding interview preparation, technical skills, or behavioral aspects can be derived from this narrative."
+      ],
+      "field_expectations": "The narrative describes an offline, 6-month internship with a Monday to Friday, 9 AM to 6 PM working schedule at Atkins Realis. However, no information about the specific teams, projects, responsibilities, or field-specific expectations for an M.E (Mech/Transport/Design/Structural) intern was provided."
+    }
+  ],
+  "Jr. Associate": [
+    {
+      "company": "GALE",
+      "cgpa_cutoff": 6.5,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process for GALE's Jr. Associate, Data Science role involved four stages: an Online Assessment (OA), a Group Discussion (GD), and two subsequent interview rounds.",
+        "technical_focus_areas": [
+          "Specific technical focus areas for the OA, GD, and interview rounds are not detailed in the provided experience.",
+          "However, for a Data Science role, candidates typically need strong skills in programming (e.g., Python/R), statistics, machine learning algorithms, and data structures."
+        ],
+        "behavioral_focus": [
+          "Specific behavioral questions or topics discussed during the interviews are not detailed in the provided experience.",
+          "Generally, behavioral rounds assess communication, teamwork, problem-solving approaches, and motivation."
+        ],
+        "difficulty_level": "Medium"
+      },
+      "general_advice_summary": [
+        "Prepare thoroughly for online assessments covering aptitude and technical fundamentals relevant to Data Science.",
+        "Practice group discussions to demonstrate effective communication, active listening, and collaborative problem-solving.",
+        "Brush up on core Data Science concepts, programming skills, and problem-solving abilities for the interview rounds.",
+        "Be prepared to discuss projects or experiences related to data analysis and machine learning."
+      ],
+      "field_expectations": "The Data Science field demands strong analytical capabilities, proficiency in programming languages like Python or R, a solid understanding of statistical methods, and practical knowledge of machine learning algorithms. Roles typically involve data collection, cleaning, analysis, model development, and interpretation of results to drive business insights."
+    }
+  ],
+  "Operations Excellence": [
+    {
+      "company": "Graviti Pharmaceuticals",
+      "cgpa_cutoff": null,
+      "interview_analysis": {
+        "interview_flow_summary": "The narrative only states the mode of offer was On-Campus Placements and mentions 'Recruitment Procedure:' without providing any details about the actual interview rounds or their content.",
+        "technical_focus_areas": [
+          "Information regarding specific technical focus areas is not available in the provided narrative."
+        ],
+        "behavioral_focus": [
+          "Information regarding behavioral focus areas is not available in the provided narrative."
+        ],
+        "difficulty_level": "Undetermined"
+      },
+      "general_advice_summary": [
+        "No specific advice or preparation tips were provided in the narrative due to the lack of detail on the recruitment procedure."
+      ],
+      "field_expectations": "The Operations Excellence role at Graviti Pharmaceuticals, given the eligibility for M.E(Mech/Design/Manufacturing) students, suggests a focus on optimizing manufacturing processes, supply chain, and overall operational efficiency within a pharmaceutical context. Candidates would likely be expected to apply engineering principles to improve productivity, reduce waste, ensure quality, and adhere to regulatory standards in a production environment."
+    }
+  ],
+  "Graduate Engineering Trainee": [
+    {
+      "company": "L&T",
+      "cgpa_cutoff": null,
+      "interview_analysis": {
+        "interview_flow_summary": "The student's narrative does not provide details on the recruitment procedure or interview flow.",
+        "technical_focus_areas": [
+          "Details not provided in the student experience."
+        ],
+        "behavioral_focus": [
+          "Details not provided in the student experience."
+        ],
+        "difficulty_level": "Not specified due to lack of interview details."
+      },
+      "general_advice_summary": [
+        "Specific advice derived from the interview experience is not available as the recruitment procedure details were not provided by the student. Candidates should generally prepare for core engineering concepts and company-specific knowledge for PGET roles at L&T."
+      ],
+      "field_expectations": "For a PGET role at L&T, candidates from all M.E. branches should anticipate a selection process that evaluates foundational engineering knowledge, problem-solving abilities, and potentially an understanding of large-scale industrial or infrastructure projects. The stated eligibility criteria of 6 CGPA and a dual degree indicate a preference for candidates with a strong academic background."
+    },
+    {
+      "company": "TASL (Tata Advanced Systems Ltd)",
+      "cgpa_cutoff": 6.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The provided narrative does not detail the interview flow or rounds, only asking about internship duration and mode.",
+        "technical_focus_areas": [
+          "Not specified in the narrative."
+        ],
+        "behavioral_focus": [
+          "Not specified in the narrative."
+        ],
+        "difficulty_level": "Undetermined due to lack of interview details."
+      },
+      "general_advice_summary": [
+        "Maintain a CGPA above 6.0 to meet eligibility criteria for TASL.",
+        "Prepare for roles like PGET and Modelling & Simulation, focusing on relevant mechanical engineering concepts and tools.",
+        "Be prepared for 2 selection rounds as indicated by the company information.",
+        "The CTC for PGET roles at TASL is 8 LPA."
+      ],
+      "field_expectations": "For PGET and Modelling & Simulation roles in Mechanical engineering at TASL, candidates should expect to demonstrate strong foundational knowledge in mechanical principles, potentially including familiarity with simulation software, CAD/CAE tools, and problem-solving skills relevant to advanced systems."
+    }
+  ],
+  "Edg": [
+    {
+      "company": "MathWorks",
+      "cgpa_cutoff": 7.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The recruitment process involved an Online Assessment, followed by a Group Discussion, and then three rounds of interviews.",
+        "technical_focus_areas": [
+          "Data Structures and Algorithms",
+          "Object-Oriented Programming (OOP) concepts",
+          "C/C++ programming",
+          "Operating Systems fundamentals",
+          "Problem-solving skills",
+          "Potentially MATLAB knowledge depending on the specific team."
+        ],
+        "behavioral_focus": [
+          "Discussion of past projects and contributions",
+          "Problem-solving approach and thought process",
+          "Motivation for joining MathWorks and the EDG role",
+          "Teamwork and collaboration experiences",
+          "Handling challenges and failures."
+        ],
+        "difficulty_level": "Medium to Hard"
+      },
+      "general_advice_summary": [
+        "Thoroughly prepare Data Structures and Algorithms, and Object-Oriented Programming.",
+        "Practice coding in C/C++ and be ready to discuss your approach.",
+        "Be familiar with your projects and be able to articulate your contributions and challenges.",
+        "Research MathWorks and the EDG role to demonstrate genuine interest.",
+        "Prepare for group discussions by practicing communication and collaboration."
+      ],
+      "field_expectations": "Expect a role focused on developing and enhancing software tools for technical computing. The position requires strong foundational knowledge in computer science, excellent problem-solving abilities, and a collaborative mindset to work within engineering teams. Attention to detail and a commitment to quality are crucial."
+    }
+  ],
+  "Various Roles": [
+    {
+      "company": "MediaTek",
+      "cgpa_cutoff": 7.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process for MediaTek involves 3 rounds. The specific details regarding the nature and content of each round are not provided in the student's narrative.",
+        "technical_focus_areas": [
+          "Specific technical focus areas were not detailed in the provided experience."
+        ],
+        "behavioral_focus": [
+          "Behavioral interview aspects were not detailed in the provided experience."
+        ],
+        "difficulty_level": "Medium"
+      },
+      "general_advice_summary": [
+        "The provided narrative is incomplete and does not offer specific advice. However, candidates should prepare thoroughly for technical rounds, especially given MediaTek's industry focus, and be ready for multiple selection stages."
+      ],
+      "field_expectations": "For a Senior Software Engineer role at MediaTek with a 26.5 LPA CTC, candidates are expected to possess strong technical acumen, likely in areas relevant to semiconductor design, embedded systems, or related software development. An M.E. degree and a CGPA above 7.0 are eligibility criteria, indicating a preference for candidates with a solid academic foundation and specialized knowledge. The role demands significant expertise and problem-solving capabilities."
+    }
+  ],
+  " Mts-1": [
+    {
+      "company": "Nielsen",
+      "cgpa_cutoff": null,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process for Nielsen consisted of one Online Assessment (OA) followed by two interview rounds. The OA included objective questions on DBMS, Operating Systems, and OOPs, along with two coding problems on Arrays and Dynamic Programming. Interview Round 1 focused on Dynamic Programming (specifically Wildcard Matching) and Strings. Interview Round 2 involved a String-based problem, a discussion on resume projects, and questions on core CS fundamentals.",
+        "technical_focus_areas": [
+          "DBMS",
+          "Operating Systems",
+          "OOPs",
+          "Arrays",
+          "Dynamic Programming",
+          "Strings",
+          "Core CS Fundamentals"
+        ],
+        "behavioral_focus": [
+          "Project discussions"
+        ],
+        "difficulty_level": "Medium"
+      },
+      "general_advice_summary": [
+        "Start serious preparation from the third year, first semester.",
+        "Follow structured DSA series/sheets like Striver's A2Z DSA.",
+        "Master core CS fundamentals (DBMS, OS, OOPs).",
+        "Practice coding problems extensively, especially Arrays, Dynamic Programming, and Strings.",
+        "Be prepared to discuss projects listed on your resume in detail."
+      ],
+      "field_expectations": "For an SDE-1 role, strong proficiency in Data Structures and Algorithms (DSA) is expected, with a particular emphasis on Dynamic Programming and String manipulation. A solid understanding of core Computer Science fundamentals such as DBMS, Operating Systems, and OOPs is crucial. Candidates should also be able to articulate their project experiences and demonstrate problem-solving skills."
+    }
+  ],
+  "Core Engineering": [
+    {
+      "company": "Qualcomm",
+      "cgpa_cutoff": 7.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process for Qualcomm's Hardware Engineer role consisted of 1 Online Assessment followed by 2 interview rounds.",
+        "technical_focus_areas": [
+          "Digital Logic Design",
+          "VLSI Concepts",
+          "Computer Architecture",
+          "Verilog/VHDL",
+          "Timing Analysis"
+        ],
+        "behavioral_focus": [
+          "Not specified in the provided narrative."
+        ],
+        "difficulty_level": "Not specified"
+      },
+      "general_advice_summary": [
+        "The provided narrative is incomplete regarding interview content, but for a Hardware Engineer role at Qualcomm, it's crucial to have a strong grasp of fundamental digital electronics, VLSI design principles, and computer architecture.",
+        "Practice problem-solving and be prepared for in-depth technical discussions related to hardware design and verification."
+      ],
+      "field_expectations": "A Hardware Engineer role at Qualcomm demands deep technical expertise in areas like chip design, verification, and system architecture. Expect a fast-paced, innovation-driven environment requiring continuous learning and strong problem-solving skills in complex hardware systems."
+    },
+    {
+      "company": "Make sure you understand the basics of all the topics and tech stack listed on your",
+      "cgpa_cutoff": 7.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process began with an Online Assessment consisting of multiple-choice questions on core CS fundamentals and aptitude. This was followed by three interview rounds. The first technical round covered basic CS fundamentals, AI/ML/DL concepts, logic-based problems, and discussions on PS1 and SI projects. The second round was a standard HR interview focusing on basic HR questions. The third technical round, conducted due to high competition, involved in-depth questions about AI/ML projects listed on the resume and a simple DSA coding problem.",
+        "technical_focus_areas": [
+          "Core CS Fundamentals",
+          "AI/ML/DL Concepts",
+          "Logic-based Problem Solving",
+          "Project Discussions (PS1, SI, Resume Projects)",
+          "Data Structures and Algorithms (simple coding)"
+        ],
+        "behavioral_focus": [
+          "Basic HR Questions"
+        ],
+        "difficulty_level": "Medium"
+      },
+      "general_advice_summary": [
+        "Ensure a strong understanding of core CS fundamentals and aptitude topics.",
+        "Master AI, ML, and DL concepts thoroughly.",
+        "Be prepared to explain all projects (PS1, SI, and those on your resume) in detail, especially for technical roles.",
+        "Practice logic-based problems and simple Data Structures and Algorithms.",
+        "Prepare for common HR questions.",
+        "Understand the basics of all topics and the tech stack listed on your resume/relevant to the role."
+      ],
+      "field_expectations": "Candidates for AI-ML Engineer roles should expect a multi-stage selection process, typically including an Online Assessment and multiple technical interviews. Technical rounds will heavily emphasize CS fundamentals, AI/ML/DL theory, and in-depth discussions of relevant projects. Coding skills, even for simple DSA problems, may be assessed. HR rounds are standard. Be prepared for competitive scenarios that might lead to additional interview rounds."
+    },
+    {
+      "company": "Sedemac",
+      "cgpa_cutoff": 6.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process for Sedemac typically involves 3 rounds. Candidates can expect an initial technical screening focusing on fundamental programming (C/C++) and basic embedded concepts. This is usually followed by a more in-depth technical round covering advanced embedded systems, detailed project discussions, and design challenges. The final round is likely managerial or HR, assessing cultural fit, problem-solving approach, and motivation for the role.",
+        "technical_focus_areas": [
+          "C/C++ programming (especially embedded C)",
+          "Data Structures and Algorithms",
+          "Microcontrollers/Microprocessors (e.g., ARM, PIC)",
+          "RTOS concepts (e.g., FreeRTOS, uCOS)",
+          "Communication Protocols (I2C, SPI, UART, CAN, Ethernet)",
+          "Digital and Analog Electronics fundamentals",
+          "Hardware-Software Interfacing and Debugging",
+          "Operating System concepts (relevant to embedded)"
+        ],
+        "behavioral_focus": [
+          "Problem-solving approach and analytical skills",
+          "Detailed discussion of past projects and challenges faced",
+          "Motivation for pursuing a career in embedded systems",
+          "Teamwork and collaboration abilities",
+          "Adaptability and willingness to learn new technologies"
+        ],
+        "difficulty_level": "Hard"
+      },
+      "general_advice_summary": [
+        "Develop a strong foundation in C/C++ programming and Data Structures & Algorithms, with a specific emphasis on embedded applications.",
+        "Gain hands-on experience through projects involving microcontrollers, RTOS, and various communication protocols.",
+        "Be prepared to articulate your project experiences, including design choices, technical challenges, and solutions.",
+        "Brush up on fundamental digital and analog electronics concepts relevant to embedded systems.",
+        "Demonstrate genuine enthusiasm for embedded systems and a proactive learning attitude."
+      ],
+      "field_expectations": "An Embedded Systems Engineer at Sedemac is expected to be deeply involved in the design, development, and testing of firmware and software for real-time control systems. This role demands a robust understanding of hardware-software interaction, proficiency in debugging on target hardware, and potentially working with various sensors, actuators, and complex control algorithms. Continuous learning and adaptability to evolving embedded technologies are crucial for success."
+    },
+    {
+      "company": "Tenstorrent",
+      "cgpa_cutoff": 7.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process for Tenstorrent consisted of 2 interview rounds. No further details regarding the specific content or structure of these rounds were provided in the narrative.",
+        "technical_focus_areas": [
+          "Specific technical focus areas were not detailed in the narrative. However, for a 'Core debugging' role, strong fundamentals in digital design, computer architecture, and debugging methodologies are typically expected."
+        ],
+        "behavioral_focus": [
+          "Behavioral questions were not explicitly mentioned in the provided experience."
+        ],
+        "difficulty_level": "Not specified"
+      },
+      "general_advice_summary": [
+        "Given the 'Core debugging' role, focus on strengthening fundamentals in digital logic, computer architecture, and debugging techniques.",
+        "Prepare for in-depth technical interviews, as the narrative only mentions 2 interview rounds without further detail.",
+        "Be ready to discuss relevant projects and problem-solving approaches."
+      ],
+      "field_expectations": "The 'Core debugging' role at Tenstorrent, with a CTC of 29 LPA, suggests a highly specialized and challenging technical position. Candidates are expected to have a deep understanding of hardware and software interaction, debugging tools, and system-level problem-solving. The role likely involves working on complex processor architectures or AI accelerators, requiring strong analytical skills and attention to detail."
+    }
+  ],
+  "Asic Digital Design Engineer": [
+    {
+      "company": "SYNOPSYS",
+      "cgpa_cutoff": 7.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process for SYNOPSYS consisted of 1 Online Assessment (OA) followed by 3 interview rounds, totaling 4 rounds.",
+        "technical_focus_areas": [
+          "Specific technical questions were not detailed in the provided narrative."
+        ],
+        "behavioral_focus": [
+          "Specific behavioral questions were not detailed in the provided narrative."
+        ],
+        "difficulty_level": "Undetermined"
+      },
+      "general_advice_summary": [
+        "Further details on interview questions are needed to provide specific advice.",
+        "Candidates should prepare for an Online Assessment and multiple interview rounds as indicated by the selection criteria."
+      ],
+      "field_expectations": "The ASIC Digital Design Engineer role typically requires strong fundamentals in digital electronics, Verilog/VHDL, VLSI design concepts, and timing analysis. Candidates should expect questions related to these core areas, even though specific questions were not detailed in this experience."
+    }
+  ],
+  " Modelling And Simulation Intern": [
+    {
+      "company": "TASL (Tata Advanced Systems Ltd)",
+      "cgpa_cutoff": 6.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The provided narrative does not detail the interview flow or rounds, only asking about internship duration and mode.",
+        "technical_focus_areas": [
+          "Not specified in the narrative."
+        ],
+        "behavioral_focus": [
+          "Not specified in the narrative."
+        ],
+        "difficulty_level": "Undetermined due to lack of interview details."
+      },
+      "general_advice_summary": [
+        "Maintain a CGPA above 6.0 to meet eligibility criteria for TASL.",
+        "Prepare for roles like PGET and Modelling & Simulation, focusing on relevant mechanical engineering concepts and tools.",
+        "Be prepared for 2 selection rounds as indicated by the company information.",
+        "The CTC for PGET roles at TASL is 8 LPA."
+      ],
+      "field_expectations": "For PGET and Modelling & Simulation roles in Mechanical engineering at TASL, candidates should expect to demonstrate strong foundational knowledge in mechanical principles, potentially including familiarity with simulation software, CAD/CAE tools, and problem-solving skills relevant to advanced systems."
+    }
+  ],
+  "Analog Engineer": [
+    {
+      "company": "Try honing your soft skills. Not just for this company, it helps in the interview process",
+      "cgpa_cutoff": 6.0,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process consisted of 2 rounds: an Online Assessment (Round 1) followed by 1 Technical Interview.",
+        "technical_focus_areas": [
+          "Online Assessment (specific topics not detailed)",
+          "Technical Interview for Analog Engineer role (likely covering Analog Circuits, VLSI, Device Physics, etc.)"
+        ],
+        "behavioral_focus": [
+          "Not explicitly mentioned in the provided experience."
+        ],
+        "difficulty_level": "Medium"
+      },
+      "general_advice_summary": [
+        "Hone your soft skills as they are crucial for the interview process.",
+        "Prepare thoroughly for online assessments and technical interviews, especially for core concepts related to the Analog Engineer role."
+      ],
+      "field_expectations": "The field expects strong technical proficiency in analog design for roles like Analog Engineer, with high compensation packages (38-39 LPA). A good academic record (CGPA above 6.0) is a prerequisite, and the selection process typically involves online assessments and technical interviews for eligible branches (ECE, EEE, ENI)."
+    }
+  ],
+  "Se": [
+    {
+      "company": "Try to be comfortable with Java because a lot of the OOP questions were Java",
+      "cgpa_cutoff": 7.5,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process involved 1 Online Assessment followed by 2 interview rounds. Details regarding the content of these rounds were not provided.",
+        "technical_focus_areas": [
+          "Java",
+          "Object-Oriented Programming (OOP)"
+        ],
+        "behavioral_focus": [
+          "Not specified in the provided narrative."
+        ],
+        "difficulty_level": "Not specified in the provided narrative."
+      },
+      "general_advice_summary": [
+        "Be comfortable with Java, especially Object-Oriented Programming (OOP) concepts, as many questions focus on Java OOP."
+      ],
+      "field_expectations": "For roles such as Software Engineer (SE) or SDE-1, a strong academic background with a CGPA cutoff of 7.5 for CSE students is expected. The compensation package is competitive, offering 25 LPA."
+    }
+  ],
+  " Program Associate": [
+    {
+      "company": "Leetcode, GFG",
+      "cgpa_cutoff": 7.5,
+      "interview_analysis": {
+        "interview_flow_summary": "The selection process involved online assessment coding rounds, described as relatively easy, followed by interviews that were easy to moderately difficult. The overall process consists of 3-4 rounds.",
+        "technical_focus_areas": [
+          "Data Structures and Algorithms (DSA) as indicated by online assessment coding rounds."
+        ],
+        "behavioral_focus": [
+          "Not explicitly detailed in the provided experience."
+        ],
+        "difficulty_level": "Easy to Medium"
+      },
+      "general_advice_summary": [
+        "Focus on practicing Data Structures and Algorithms, as coding rounds are a key part of the selection process.",
+        "Prepare for interviews that range from easy to moderately difficult, implying a need for solid foundational knowledge."
+      ],
+      "field_expectations": "For a Data Analyst role, expect a significant emphasis on problem-solving skills demonstrated through coding rounds. The high CTC of 24 LPA suggests a demanding role, likely requiring strong analytical and technical proficiency."
+    }
+  ]
+}
